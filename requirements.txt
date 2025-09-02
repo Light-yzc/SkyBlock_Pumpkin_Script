@@ -1,0 +1,8 @@
+pynput
+numpy
+Pillow
+albumentations
+pygetwindow
+mss
+onnxruntime
+opencv-python
