@@ -1,6 +1,4 @@
-好的，这是一个更新后的版本，添加了Emoji并确保只有免责声明是中英双语，其余部分为中文。
 
----
 
 # 🎃 自动南瓜机
 
@@ -62,4 +60,4 @@ This script is for technical analysis and educational purposes only. The user as
 [点击查看：脚本使用教程](https://www.bilibili.com/video/BV1w4aAz5EJ1/)
 
 ---
-PS:如果校准不好请用F1禁用MC的图标，可能会对识别有影响。
+PS:如果校准不好请用 `F1` 禁用MC的图标，可能会对识别有影响。
