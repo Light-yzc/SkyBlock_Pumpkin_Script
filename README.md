@@ -57,7 +57,9 @@ This script is for technical analysis and educational purposes only. The user as
 * 请严格按照下面视频里的操作来修改你的花园布局。
 
 ---
-
 ## 🎥 视频教程
 
 [点击查看：脚本使用教程](https://www.bilibili.com/video/BV1w4aAz5EJ1/)
+
+---
+PS:如果校准不好请用F1禁用MC的图标，可能会对识别有影响。
